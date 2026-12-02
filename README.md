@@ -4,7 +4,7 @@ EcoBolsas es un eCommerce de bolsas reutilizables (friselina y algodón) para co
 
 Los visitantes pueden recorrer el catálogo, buscar productos y armar un carrito. Los usuarios registrados además pueden entrar a un panel de gestión para agregar, editar y eliminar productos, que se guardan en Firebase.
 
-**Deploy:** [pegar acá la URL del deploy](https://ejemplo.com)
+**Deploy:** [https://superb-pithivier-0db7b5.netlify.app](https://superb-pithivier-0db7b5.netlify.app)
 
 ## Tecnologías
 
@@ -79,7 +79,7 @@ Los visitantes pueden recorrer el catálogo, buscar productos y armar un carrito
 1. Clonar el repositorio y entrar a la carpeta:
 
    ```bash
-   git clone URL_DEL_REPOSITORIO
+   git clone https://github.com/maxiblancovillar/proyecto-final-react.git
    cd proyecto-final-react
    ```
 
@@ -208,5 +208,5 @@ El proyecto está listo para publicarse en Vercel o Netlify (`vercel.json` y `pu
 2. Cargar las mismas variables de `.env.local` en la configuración de variables de entorno del servicio.
 3. En Firebase, agregar el dominio del deploy en **Authentication > Configuración > Dominios autorizados**.
 
-- Deploy: [pegar acá la URL del deploy](https://ejemplo.com)
-- Repositorio: [pegar acá la URL de GitHub](https://github.com/)
+- Deploy: [https://superb-pithivier-0db7b5.netlify.app](https://superb-pithivier-0db7b5.netlify.app)
+- Repositorio: [https://github.com/maxiblancovillar/proyecto-final-react](https://github.com/maxiblancovillar/proyecto-final-react)
