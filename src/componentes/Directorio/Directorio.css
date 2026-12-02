@@ -1,0 +1,9 @@
+.directorio {
+  padding: 1.5rem 1rem;
+}
+
+.directorio-estado {
+  margin: 1.5rem auto;
+  max-width: 500px;
+  font-weight: 600;
+}

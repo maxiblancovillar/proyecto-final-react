@@ -1,0 +1,23 @@
+.tarjeta-contacto {
+  align-items: center;
+  padding-top: 1.2rem;
+  height: 100%;
+  transition: transform 0.2s ease;
+}
+
+.tarjeta-contacto:hover {
+  transform: translateY(-4px);
+}
+
+.tarjeta-foto {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #8de2d6;
+}
+
+.tarjeta-contacto .card-link {
+  font-size: 0.9rem;
+  word-break: break-all;
+}

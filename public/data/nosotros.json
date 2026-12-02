@@ -1,0 +1,6 @@
+[
+  { "id": 1, "nombre": "Maximiliano Blanco", "email": "maxi.blanco@miapp.com", "puesto": "CEO", "foto": "/images/avatar1.svg" },
+  { "id": 2, "nombre": "Lucía Fernández", "email": "lucia.fernandez@miapp.com", "puesto": "CTO", "foto": "/images/avatar2.svg" },
+  { "id": 3, "nombre": "Martín Gómez", "email": "martin.gomez@miapp.com", "puesto": "Desarrollador Frontend", "foto": "/images/avatar3.svg" },
+  { "id": 4, "nombre": "Sofía Ramírez", "email": "sofia.ramirez@miapp.com", "puesto": "Diseñadora UX/UI", "foto": "/images/avatar4.svg" }
+]

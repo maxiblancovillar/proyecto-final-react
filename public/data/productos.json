@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Bolsa de Friselina con Fuelle",
+    "precio": 1200,
+    "stock": 500,
+    "descripcion": "Bolsa de friselina de 80 gramos con fuelle y manijas. Disponible en blanco, beige y negro.",
+    "imagen": "/images/bolsa-friselina.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Bolsa de Friselina Metalizada",
+    "precio": 1600,
+    "stock": 300,
+    "descripcion": "Bolsa de friselina laminada con terminación metalizada y manijas negras. Disponible en plateado, dorado y negro.",
+    "imagen": "/images/bolsa-friselina-metalizada.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Bolsa de Algodón 38x42",
+    "precio": 2860,
+    "stock": 200,
+    "descripcion": "Bolsa de tela de algodón crudo con manijas largas. Ideal para estampar con tu logo.",
+    "imagen": "/images/bolsa-algodon.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Bolsa de Algodón Reciclado",
+    "precio": 2200,
+    "stock": 250,
+    "descripcion": "Bolsa de algodón reciclado con manijas largas. Disponible en rojo, azul, verde y gris.",
+    "imagen": "/images/bolsa-algodon-colores.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Bolsa de Algodón con Fuelle",
+    "precio": 2900,
+    "stock": 150,
+    "descripcion": "Bolsa de algodón grande con fuelle, ideal para compras o para la playa.",
+    "imagen": "/images/bolsa-algodon-fuelle.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Mochila de Friselina",
+    "precio": 1800,
+    "stock": 400,
+    "descripcion": "Mochila tipo saco con cordones negros, liviana y resistente. Disponible en blanco y beige.",
+    "imagen": "/images/mochila-friselina.jpg"
+  }
+]
